@@ -1,0 +1,99 @@
+/* 전체 페이지 */
+#app {
+    min-height: 100vh;
+}
+
+
+
+/* Swiper 전체 배경 */
+.slide-wrap {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    margin-top: 80px;
+
+    background-image: url("/img/image10.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+}
+
+/* Swiper 영역 */
+.mySwiper {
+    width: 100%;
+    height: 650px;
+    /* 슬라이드 높이 */
+
+
+    --swiper-navigation-color: purple;
+    --swiper-pagination-color: purple;
+}
+
+/* 슬라이드 기본 설정 */
+.mySwiper .swiper-slide {
+    width: 100%;
+    height: 100%;
+
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+
+}
+
+/* 슬라이드 안쪽 이미지 */
+.mySwiper .slide-img {
+    width: 100%;
+    height: 100%;
+
+
+
+    overflow: hidden;
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+/* 슬라이드 글자 */
+.mySwiper .swiper-slide span {
+    position: absolute;
+    z-index: 1;
+    color: #FFF6E5;
+    font-size: 30px;
+    font-style: italic;
+
+}
+
+/* 이전 / 다음 버튼 */
+.mySwiper .swiper-button-next,
+.mySwiper .swiper-button-prev {
+    color: purple;
+    transition: 0.3s;
+}
+
+.mySwiper .swiper-button-next:hover,
+.mySwiper .swiper-button-prev:hover {
+    color: #ffffff;
+}
+
+.Sig {
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    color: #FFF6E5;
+    font-size: 50px;
+
+}
