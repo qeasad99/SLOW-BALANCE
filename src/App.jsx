@@ -1,5 +1,6 @@
 import './App.css'
 import Menu from "./com/Menu";
+import Detail from "./com/Detail";
 import products from "./data";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
@@ -56,6 +57,8 @@ function MenuPage({ initialCategory = "전체" }) {
             <button className={list === "커피" ? "active" : ""} onClick={() => { setList("커피") }} >커피</button>
             <button className={list === "디저트" ? "active" : ""} onClick={() => { setList("디저트") }} >디저트</button>
 
+
+
             <div className="product-list">
                 {(search ? result : items).map((item) => {
                     return <Menu item={item} key={item.id} />;
@@ -85,6 +88,7 @@ function App() {
                         <li><Link to="/Des">DESSERT</Link></li>
                     </ul>
                 </nav>
+
             </header>
             <visual>
 
@@ -97,7 +101,9 @@ function App() {
                 </div>
             </visual>
 
-
+            <div className="home-btn-wrap">
+                <Link to="/" className="home-link">Home</Link>
+            </div>
 
 
             <Routes>
@@ -105,7 +111,9 @@ function App() {
                 <Route path="/Menu" element={<MenuPage key="all-menu" />} />
                 <Route path="/Cof" element={<MenuPage key="coffee" initialCategory="커피" />} />
                 <Route path="/Des" element={<MenuPage key="dessert" initialCategory="디저트" />} />
+                <Route path="/Detail/:id" element={<Detail />} />
             </Routes>
+
             <div className="slide-wrap">
                 <h2 className="Sig">SIGNATURE</h2>
                 <Swiper
