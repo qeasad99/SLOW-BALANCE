@@ -53,11 +53,12 @@ function MenuPage({ initialCategory = "전체" }) {
                         return setSearch(e.target.value);
                     }}></input>
                     <FontAwesomeIcon icon={faMagnifyingGlass} className="search-icon" /></div>
-                <button className={list === "전체" ? "active" : ""}
-                    onClick={() => { setList("전체") }}>전체</button>
-                <button className={list === "커피" ? "active" : ""} onClick={() => { setList("커피") }} >커피</button>
-                <button className={list === "음료" ? "active" : ""} onClick={() => { setList("음료") }}>음료</button>
-                <button className={list === "디저트" ? "active" : ""} onClick={() => { setList("디저트") }} >디저트</button></div>
+                <div className="allbutton">
+                    <button className={list === "전체" ? "active" : ""}
+                        onClick={() => { setList("전체") }}>전체</button>
+                    <button className={list === "커피" ? "active" : ""} onClick={() => { setList("커피") }} >커피</button>
+                    <button className={list === "음료" ? "active" : ""} onClick={() => { setList("음료") }}>음료</button>
+                    <button className={list === "디저트" ? "active" : ""} onClick={() => { setList("디저트") }} >디저트</button></div></div>
 
 
 
